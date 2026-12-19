@@ -1,7 +1,7 @@
 {
     "name": "aoding9/laravel-admin",
     "description": "Dcat admin fork based on PrintNow/dcat-admin — Laravel 10-13 / PHP 8.1+ (incl. 8.5)",
-    "version": "2.4.5",
+    "version": "2.5.0",
     "type": "library",
     "keywords": [
         "dcat",
@@ -29,7 +29,7 @@
         }
     ],
     "require": {
-        "php": ">=8.1",
+        "php": "^8.5",
         "laravel/framework": "~10.0|~11.0|~12.0|~13.0",
         "spatie/eloquent-sortable": "^4.0|^5.0",
         "ext-dom": "*",

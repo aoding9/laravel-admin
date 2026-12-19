@@ -8,7 +8,7 @@
     <a href="https://packagist.org/packages/aoding9/laravel-admin"><img src="https://poser.pugx.org/aoding9/laravel-admin/v/stable" /></a>
     <a href="https://packagist.org/packages/aoding9/laravel-admin"><img src="https://img.shields.io/packagist/dt/aoding9/laravel-admin.svg" /></a>
     <a href="https://packagist.org/packages/aoding9/laravel-admin"><img src="https://img.shields.io/packagist/v/aoding9/laravel-admin.svg" /></a>
-    <img src="https://img.shields.io/badge/PHP-8.1~8.5-59a9f8.svg?style=flat" />
+    <img src="https://img.shields.io/badge/PHP-8.5+-59a9f8.svg?style=flat" />
     <img src="https://img.shields.io/badge/Laravel-10~13-59a9f8.svg?style=flat" />
 </p>
 
@@ -18,10 +18,6 @@
 
 | | Laravel 10 | Laravel 11 | Laravel 12 | Laravel 13 |
 |---|:---:|:---:|:---:|:---:|
-| PHP 8.1 | ✅ | ✅ | ✅ | ✅ |
-| PHP 8.2 | ✅ | ✅ | ✅ | ✅ |
-| PHP 8.3 | ✅ | ✅ | ✅ | ✅ |
-| PHP 8.4 | ✅ | ✅ | ✅ | ✅ |
 | PHP 8.5 | ✅ | ✅ | ✅ | ✅ |
 
 ## 安装
@@ -43,7 +39,7 @@ php artisan admin:install
 
 - **Laravel 13**：修复 `redirect()->with()` 将 `MessageBag` 序列化为数组导致视图报错的问题，引入 `SessionMessage` 值对象替代，兼容 PHP session JSON / PHP 两种序列化模式
 - **Laravel 12**：新增支持
-- **PHP 8.4 / 8.5**：修复隐式 nullable 参数声明等兼容性问题，最低 PHP 版本提升至 8.1
+- **PHP 8.4 / 8.5**：修复隐式 nullable 参数声明等兼容性问题，当前版本要求 PHP ^8.5
 
 ### 安全修复
 
