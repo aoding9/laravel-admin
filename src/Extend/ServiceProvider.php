@@ -85,6 +85,11 @@ abstract class ServiceProvider extends LaravelServiceProvider
     {
         $this->autoRegister();
 
+        // Settings remain accessible even when the extension is disabled.
+        if ($lang = $this->getLangPath()) {
+            $this->loadTranslationsFrom($lang, $this->getName());
+        }
+
         if ($this->disabled()) {
             return;
         }
@@ -101,10 +106,6 @@ abstract class ServiceProvider extends LaravelServiceProvider
     {
         if ($views = $this->getViewPath()) {
             $this->loadViewsFrom($views, $this->getName());
-        }
-
-        if ($lang = $this->getLangPath()) {
-            $this->loadTranslationsFrom($lang, $this->getName());
         }
 
         if ($routes = $this->getRoutes()) {
